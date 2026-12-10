@@ -1,0 +1,10 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==5.23.0
+safetensors==0.8.0
+numpy==2.4.4
+scipy==1.17.1
+rasterio==1.5.2
+shapely==2.1.2
+PyYAML==6.0.3
+pytest==9.2.0

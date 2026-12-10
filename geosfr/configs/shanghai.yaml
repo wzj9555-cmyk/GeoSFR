@@ -1,0 +1,21 @@
+seed: 42
+data:
+  tessera: data/shanghai/Tessera/2025/embeddings_128d_float32.tif
+  aerial: data/shanghai/Aerial/2025/level_09_1-500_gcj02.tif
+  boundary: data/shanghai/boundary/zjaixz_area.geojson
+  aerial_reference: gcj02
+  dino: data/weights/dinov2-small
+  land: data/shanghai/labels/land_cover.tif
+  buildings: data/shanghai/labels/buildings.geojson
+training:
+  seeds: [42, 43, 44]
+  label_seed: 42
+  label_fraction: 0.25
+  batch_size: 8
+  microbatch: 2
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  epochs: 30
+  patience: 6
+  scale_weight: 0.1
+  dino_weight: 0.1

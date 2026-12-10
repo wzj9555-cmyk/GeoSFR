@@ -1,3 +1,10 @@
+# 私有文件
+data/
+.DS_Store
+AGENTS.md
+.vscode
+__init__.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
